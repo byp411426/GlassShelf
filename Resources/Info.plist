@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>GlassShelf</string>
+<key>CFBundleName</key><string>文件暂存架</string>
+<key>CFBundleIdentifier</key><string>io.github.byp411426.GlassShelf</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>5</string>
+<key>CFBundleShortVersionString</key><string>1.4</string>
+<key>CFBundleIconFile</key><string>Shelf</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSServices</key><array><dict>
+<key>NSMenuItem</key><dict><key>default</key><string>加入文件暂存架</string></dict>
+<key>NSMessage</key><string>addToShelf</string>
+<key>NSPortName</key><string>GlassShelf</string>
+<key>NSSendTypes</key><array><string>public.file-url</string></array>
+</dict></array>
+</dict></plist>
